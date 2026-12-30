@@ -266,7 +266,7 @@ let answered=false;
 const categories=document.getElementById("categories");
 Object.keys(data).forEach(name=>{
  const b=document.createElement("button");
- b.textContent=name+" — 10 Questions";
+ b.textContent = name + " — " + data[name].length + " Questions";
  b.onclick=()=>startQuiz(name);
  categories.appendChild(b);
 });
